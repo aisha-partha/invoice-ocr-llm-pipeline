@@ -1,0 +1,8 @@
+# Core dependencies
+easyocr==1.7.1
+anthropic>=0.30.0
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# Development dependencies
+pytest>=7.0.0

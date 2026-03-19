@@ -1,0 +1,49 @@
+# Virtual environment
+venv/
+invoice-env/
+
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# Dataset images - don't commit
+images/
+
+# Output files
+output.csv
+output_hybrid.csv
+output_vision.csv
+output_flagged.csv
+
+# OCR cache
+.ocr_cache/
+
+# Kaggle
+*.json
+kaggle.json
+
+# Mac specific
+.DS_Store
+.AppleDouble
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Jupyter
+.ipynb_checkpoints/
